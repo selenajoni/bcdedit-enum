@@ -1,0 +1,2 @@
+# bcdedit-enum
+bcdedit /enum
